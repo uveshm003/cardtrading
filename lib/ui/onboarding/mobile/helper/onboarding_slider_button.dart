@@ -22,9 +22,9 @@ class OnBoardingSliderButton extends StatelessWidget {
         return SliderButton(
           backgroundColor: AppColors.background,
           width: double.infinity,
-          action: () {
+          action: () async {
             onBoardingWatch.changePage(0);
-            Navigator.pushReplacement(
+            await Navigator.pushReplacement(
               context,
               MaterialPageRoute(
                 builder: (BuildContext context) {
@@ -32,6 +32,7 @@ class OnBoardingSliderButton extends StatelessWidget {
                 },
               ),
             );
+            return true;
           },
           alignLabel: Alignment.center,
           highlightedColor: AppColors.primary,
