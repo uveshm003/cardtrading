@@ -2,6 +2,7 @@ import 'package:cardtrading/ui/home_screen/mobile/helper/home_screen_drawer.dart
 import 'package:cardtrading/ui/utils/theme/assets.dart';
 import 'package:cardtrading/ui/utils/theme/colors.dart';
 import 'package:cardtrading/ui/utils/theme/text_style.dart';
+import 'package:cardtrading/ui/utils/widget/common_appbar.dart';
 import 'package:cardtrading/ui/utils/widget/common_paragraph.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -16,10 +17,8 @@ class AboutUsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: AppColors.background,
-      appBar: AppBar(
-        elevation: 0,
+      appBar: CommonAppBar(
         backgroundColor: AppColors.background,
-        ///Opens Drawer
         leading: IconButton(
           icon: SvgPicture.asset('${AppAssets.svgLocation}menu.svg'),
           onPressed: () {
@@ -33,14 +32,14 @@ class AboutUsScreen extends StatelessWidget {
             );
           },
         ),
-        title: Text(
+        titleWidget: Text(
           title,
           style: TextStyles.bold.copyWith(
             fontSize: 16.sp,
             color: AppColors.white,
           ),
         ),
-        centerTitle: true,
+        isTitleCentered: true,
       ),
       body: const Column(
         children: [

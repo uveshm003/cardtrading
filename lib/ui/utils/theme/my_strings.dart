@@ -115,6 +115,7 @@ class AppStrings {
   static const keyBuilding = 'Building';
   static const keyFloor = 'Floor';
   static const keyHouseNo = 'House No*';
+  static const keyAddAddress = 'Add Address';
   static const keyEnterReferral = 'Enter your Referral Code';
   static const keyApply = 'Apply';
   static const keyHaveReferral = 'I Have A Referral Code.';

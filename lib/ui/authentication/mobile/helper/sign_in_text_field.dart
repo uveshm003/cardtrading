@@ -13,16 +13,17 @@ class SignInTextField extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.all(8.0),
+      padding: EdgeInsets.all(8.0.w),
       child: TextFormField(
         onTapOutside: (pointer) {
           FocusManager.instance.primaryFocus?.unfocus();
         },
-        validator: (value){
-          if(value?.length != 10){
+        validator: (value) {
+          if (value?.length != 10) {
             return 'Enter Valid Phone Number';
+          } else {
+            return null;
           }
-          return null;
         },
         keyboardType: TextInputType.phone,
         maxLength: 10,
